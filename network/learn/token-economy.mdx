@@ -161,7 +161,7 @@ If users specify the token amount that has more than 9 decimal units, the actual
 
 ## Redelegate
 
-Redelegate operation allows a delegator to move its staked tokens from one validator to another. The tokens can be redelegated to the new validator immediately and start earning rewards. However, the redelegated tokens are still subject to the unbonding process, IF the source validator is in the active validator set or unbonding from the active validator set. During this 14 days unbounding time, it will be slashed if the original validator gets slashed.
+Redelegate operation allows a delegator to move its staked tokens from one validator to another. The tokens can be redelegated to the new validator immediately and start earning rewards. However, the redelegated tokens are still subject to the unbonding process, IF the source validator is in the active validator set or unbonding from the active validator set. During this 14 days unbonding time, it will be slashed if the original validator gets slashed.
 
 A fee of 1 IP will be charged for redelegation to prevent spamming. The fee will be burnt by the contract.
 
@@ -177,7 +177,7 @@ Delegators can choose to redelegate their tokens to another active validator eve
 
 Redelegation can only be triggered when the source and destination validators support the same token type.
 
-If users specify the token amount that has more than 9 decimal units, the actual reledegated amount will be rounded down to 9 decimal.
+If users specify the token amount that has more than 9 decimal units, the actual redelegated amount will be rounded down to 9 decimal.
 
 ## Set Withdrawal/Reward Address
 
@@ -320,7 +320,7 @@ The community pool contract address: **0xcccccc000000000000000000000000000000000
 
 The first 1,580,851 blocks after the genesis is called Singularity, during which everyone can create a validator and stake tokens but the active validator set will only have the genesis validators. There is also no new token emission, hence no reward. Unstake and redelegate are also not supported.
 
-The Genesis validator set consists of 8 validators, setup by the foundation and trusted staking institutions. 4 of them support locked tokens and the other 4 support unlocked tokens. Each of them has an initial stake of 0.001 IP. Each of them will set a commission rate. During the Singularity, the genesis valdiators will need to self delegate at least 1024 IP to perform validator operations like editing validator commission rate.
+The Genesis validator set consists of 8 validators, setup by the foundation and trusted staking institutions. 4 of them support locked tokens and the other 4 support unlocked tokens. Each of them has an initial stake of 0.001 IP. Each of them will set a commission rate. During the Singularity, the genesis validators will need to self delegate at least 1024 IP to perform validator operations like editing validator commission rate.
 
 After Singularity, the top 64 validator nodes with the highest stakes will be selected to participate in consensus and receive rewards.
 
