@@ -752,13 +752,10 @@ GET /api/v1/data-audit/scoped-groups/{group_id}/export.csv
 | Max inline scoped-group hashes | `10,000` |
 | Max inline scoped-group source records | `10,000` |
 | Max source_record_id length | `512 bytes` |
-| Max search time (`/search`) | `10 seconds` |
-| Max time of another public read request | `20 seconds` |
 
 Retry guidance:
 
 - Retry `502`, `503`, `504`, network timeouts, and `429` with exponential backoff and jitter. (Only the public scoped-group create/upload endpoints emit `429` — 60 requests/minute per IP; webhook batch endpoints never do.)
-- The public read endpoints (`/api/v1/data-audit/...`) return `503` with `Retry-After` when too many requests run at once, and `/search` returns `503` when a search runs past its time limit. A search that keeps hitting the limit needs a more specific field or value, not a retry.
 - Do not retry validation/auth `4xx` until the request is fixed.
 - Keep `data_id`, request body, and `X-Batch-Id` stable across retries.
 - Use `X-Ingestion-Source: backlog` only for backlog work; omit it for live work.
