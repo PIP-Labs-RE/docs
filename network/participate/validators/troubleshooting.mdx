@@ -9,7 +9,7 @@ Welcome to DATA Foundation node troubleshooting! This section covers common prob
 
 <Accordion title="What are the hardware requirements?">
 
-See the [system specs](/network/operating-a-node/node-setup-mainnet)
+See the [system specs](/network/participate/validators/node-setup-mainnet)
 
 </Accordion>
 
@@ -182,7 +182,7 @@ If you don\`t have create new one:
 echo '{"name":"v0.13.0","time":"0001-01-01T00:00:00Z","height":858000}' > $HOME/.story/story/cosmovisor/upgrades/v0.13.0/upgrade-info.json
 ```
 
-Find out more about automatic updates with cosmovisor [here](/network/operating-a-node/node-setup-mainnet#custom-automation).
+Find out more about automatic updates with cosmovisor [here](/network/participate/validators/node-setup-mainnet#custom-automation).
 
 </Accordion>
 
@@ -217,7 +217,7 @@ panic: Faile to consensus  state: found signature from the same key
 Solution:
 
 - The validator has been double signed. It is currently not possible to restore the validator after it has been double signed.
-- To avoid such situations, see this post on how to correctly [migrate a validator to another machine](/network/become-a-validator#migrating-a-validator-to-another-machine).
+- To avoid such situations, see this post on how to correctly [migrate a validator to another machine](/network/participate/validators/overview#migrating-a-validator-to-another-machine).
 
 </Accordion>
 
@@ -238,7 +238,7 @@ Solution:
 ./story validator create --stake ${AMOUNT_TO_STAKE_IN_WEI} --moniker ${VALIDATOR_NAME}
 ```
 
-See more options [here](/network/become-a-validator#validator-creation).
+See more options [here](/network/participate/validators/overview#validator-creation).
 
 </Accordion>
 
@@ -252,7 +252,7 @@ ERRO failed to process message msg_type= *consensus.VoteMessage err:" error addi
 
 Solution:
 
-- It looks like your node is down. To get started, check the current versions of the binaries [here](/network/operating-a-node/node-setup-mainnet).
+- It looks like your node is down. To get started, check the current versions of the binaries [here](/network/participate/validators/node-setup-mainnet).
 - If you have up-to-date binary - try updating peers, this usually happens when a node loses p2p communication:
 
 ```bash
@@ -331,7 +331,7 @@ Solution:
 - You have problems with the state of validator or a corrupted database.
 - Try using a snapshot.
   > 🚧 Be very careful with this file, especially if your validator is already signing blocks.
-- We have described how to reset your state [here](/network/more/troubleshooting#error-signing-vote).
+- We have described how to reset your state [here](/network/participate/validators/troubleshooting#error-signing-vote).
 
 ## Failed to reconnect to peer
 
@@ -390,7 +390,7 @@ ERRO error in proxyAppConn.FinalizeBlock      module=consensus err="module manag
 Solution:
 
 - Looks like you missed an update.
-- To get started, check the current versions of the binaries [here](/network/operating-a-node/node-setup-mainnet).
+- To get started, check the current versions of the binaries [here](/network/participate/validators/node-setup-mainnet).
 
 </Accordion>
 
@@ -420,7 +420,7 @@ ERRO !! Fatal error occurred, app died️ unexpectedly ! err="create comet node:
 Solution:
 
 - It appears that your node is using incorrect versions.
-- Check the current versions of the binaries [here](/network/operating-a-node/node-setup-mainnet).
+- Check the current versions of the binaries [here](/network/participate/validators/node-setup-mainnet).
 - And most likely you need to perform a rollback binary to current versions.
 
 </Accordion>
@@ -436,7 +436,7 @@ ERRO catchup replay: WAL does not contain
 Solution:
 
 - Looks like an `AppHash` issue.
-- To get started, upgrade to the current versions of the binaries [here](/network/operating-a-node/node-setup-mainnet).
+- To get started, upgrade to the current versions of the binaries [here](/network/participate/validators/node-setup-mainnet).
 - If your versions are newer than the current ones, perform a rollback.
 
 </Accordion>
@@ -531,7 +531,7 @@ ERRO Error in validation module=blocksync err="wrong Block[dot]Header[dot]AppHas
 Solution:
 
 - `Wrong AppHash` type logs means the story node version you are using is wrong.
-- Upgrade to the current versions of the binaries [here](/network/operating-a-node/node-setup-mainnet).
+- Upgrade to the current versions of the binaries [here](/network/participate/validators/node-setup-mainnet).
 - If your versions are newer than the current ones, perform a rollback.
 
 </Accordion>

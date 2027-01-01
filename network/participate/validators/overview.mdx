@@ -33,7 +33,7 @@ This section will guide you through how you can run your own validator. Validato
 
 Before proceeding, it is important to familiarize yourself with the difference between a delegator and a validator:
 
-- A **validator** is a full node that participates in consensus whose signed key resides in the `priv_validator_key.json` file under your `story` data directory. To print out your validator key details you may refer to the [validator key export section](/network/become-a-validator#validator-key-export)
+- A **validator** is a full node that participates in consensus whose signed key resides in the `priv_validator_key.json` file under your `story` data directory. To print out your validator key details you may refer to the [validator key export section](/network/participate/validators/overview#validator-key-export)
 - A **delegator** refers to an account operator that holds `IP` and wishes to participate in consensus rewards but without needing to run a validator themselves.
 
 In the same folder as where your `story` binary resides, add a `.env` file with a `PRIVATE_KEY` whose account has `IP` funded. **We recommend using your delegator account for all below operations.**
@@ -378,7 +378,7 @@ Apply a snapshot: Use a snapshot from a node that has already been upgraded to P
   --chain-id
 ```
 
-** Avaliable Flages:**
+**Available Flags:**
 
 - `--api-address`: (string) The API server address to listen on (default "\***\*\*\*\***:1317")
 - `--api-enable`: (bool) Define if the API server should be enabled
